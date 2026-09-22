@@ -1,0 +1,38 @@
+import './Total.css'
+
+function Total(props) {
+    return(
+        <div className='total'>
+            <div className='title-and-active'>
+                <div className='title'>
+                    <h3>{props.title}</h3>
+                    <p>{props.description}</p>
+                </div>
+                <div className='active'>
+                    <p className='active-tag'>Active</p>
+                    <p className='active-price'>{props.activePrice}</p>
+                    <p className='myPrice'>I pay {props.myActivePrice}</p>
+                </div>
+            </div>
+            <div className='total-and-inactive'>
+                <div className='full-total'>
+                    <div className='main-full-total'>
+                        <div className='grey-circle'></div>
+                        <p>Total: {props.totalPrice}</p>
+                    </div>
+                    <p className='myPrice'>I pay {props.myTotalPrice}</p>
+                </div>
+                <div className='inactive'>
+                    <div className='main-inactive'>
+                        <div className='red-circle'></div>
+                        <p>Total: {props.inactivePrice}</p>
+                    </div>
+                    <p className='myPrice'>I pay {props.myInactivePrice}</p>
+                </div>
+            </div>
+
+        </div>
+    )
+}
+
+export default Total;

@@ -1,0 +1,78 @@
+.total {
+    display: flex;
+    flex-direction: column;
+    border: 0px solid transparent;
+    border-radius: 8px;
+    box-shadow: 0 0 1px;
+    background-color: hsl(240, 100%, 98%);
+    justify-content: space-between;
+    width: 30%;
+}
+
+.title-and-active, .total-and-inactive {
+    padding: 1rem;
+}
+
+.title-and-active {
+    display: flex;
+    justify-content: space-between;
+}
+
+.title p {
+    width: 240px;
+}
+
+.active {
+    text-align: end;
+}
+
+.active-tag {
+    color: hsl(120, 40%, 35%);
+    background-color: hsl(120, 40%, 90%);
+    border-radius: 8px;
+    padding: 2px 6px;
+}
+
+.active-price {
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.total-and-inactive {
+    display: flex;
+    border-top: 1px solid rgba(0, 0, 0, 0.203);
+    justify-content: space-around;
+}
+
+.full-total, .inactive {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-full-total, .main-inactive {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.grey-circle, .red-circle {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.grey-circle {
+    background-color: hsl(0, 0%, 50%);
+}
+
+.red-circle {
+    background-color: hsl(0, 100%, 50%);
+}
+
+.myPrice {
+    font-style: italic;
+    font-weight: 300;
+    font-size: 14px;
+}
