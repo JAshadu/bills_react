@@ -23,7 +23,10 @@
 }
 
 .active {
-    text-align: end;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
 }
 
 .active-tag {

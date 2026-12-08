@@ -100,6 +100,7 @@ form div select {
 textarea {
     width: 450px;
     height: 100px;
+    resize: none;
 }
 
 #submit {
@@ -110,6 +111,8 @@ textarea {
     border: none;
     border-radius: 8px;
     font-size: 14px;
+    position: relative;
+    top: 4px;
 }
 
 #submit:hover {
